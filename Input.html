@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizza</title>
+</head>
+<body style="font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;">
+    <h1 style="padding-left: 5px; padding-top: 5px; font-family: system-ui, 
+    -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 
+    'Open Sans', 'Helvetica Neue', sans-serif; font-weight: bold;">Pizza Order Form</h1>
+
+    <form>
+
+    <div >
+        <label for="fname">First Name:</label>
+        <input type="text" id="fname" name="fname" placeholder="Name" style="height: 20px">
+    </div>
+
+    <br>
+
+    <div>
+        <label for="lname">Last Name:</label>
+        <input type="text" id="lname" name="lname" placeholder="Surname" style="height: 20px">
+    </div>
+
+    <br>
+
+    <div>
+        <label for="Email">Email Address:</label>
+        <input type="text" id="Email" name="Email" placeholder="Email Address" style="height: 20px">
+    </div>
+
+    <br>
+
+    <div>
+        <label for="Cnumber">Contact Number:</label>
+        <input type="tel" id="Cnumber" name="Cnumber" placeholder="Contact Number" style="height: 20px">
+    </div>
+
+    <br>
+
+    <div>
+        <label for="deliveryd">Preferred Delivery Date:</label>
+        <input type="text" id="deliveryd" name="deliveryd" placeholder="mm/dd/yyyy" style="height: 20px">
+    </div>
+
+    <br>
+
+    <div>
+        <label for="size">Size:</label>
+        
+        <br>
+
+        <label for="Small">Small</label>
+        <input type="radio" id="Small" name="size" value="Small">
+
+        <label for="Medium">Medium</label>
+        <input type="radio" id="Medium" name="size" value="Medium">
+
+        <label for="Large">Large</label>
+        <input type="radio" id="Large" name="size" value="Large">
+    </div>
+
+    <br>
+
+    <div>
+        <label for="hawaiian">Hawaiian (Php 150.00)</label>
+        <input type="checkbox" id="hawaiian" name="flavor" Hawaiian>
+
+        <label for="quantity" style="padding-left: 42px;"></label>
+        <select id="quantity" name="quantity">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        </select>
+
+        <br>
+
+        <label for="pepperoni">Pepperoni (Php 140.00)</label>
+        <input type="checkbox" id="pepperoni" name="flavor" Pepperoni>
+
+        <label for="quantity" style="padding-left: 34px;"></label>
+        <select id="quantity" name="quantity">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        </select>
+
+    
+        <br>
+
+        <label for="veggies">Vegetable (Php 130.00)</label>
+        <input type="checkbox" id="veggies" name="flavor" Vegetable>
+
+        <label for="quantity" style="padding-left: 35px;"></label>
+        <select id="quantity" name="quantity">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        </select>
+
+    </div>  
+
+    <br>
+
+    <div>
+        <label for="ccn">Credit Card Number: </label>
+        <input type="text" id="ccn" name="ccn" placeholder="xxxxxxxxxxxxxxxxxx" style="height: 30px">
+    </div>
+
+    <br>
+
+    <div>
+        <label for="pin">PIN: </label>
+        <input type="tel" id="ccn" name="ccn" placeholder="xxxxxxxxxxxxxxxxxx" style="height: 20px">
+    </div>
+    
+    <br>
+
+    <div>
+        <label for="note">Additional Note: </label>
+        <input type="text" id="note" name="note" placeholder="type here..." style="height: 100px;">
+    </div>
+
+    </form>
+
+    <a href="http://127.0.0.1:5500/Input.html">
+    <button style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">Submit Order</button>
+
+
+</body>
+</html>
